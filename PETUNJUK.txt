@@ -1,0 +1,15 @@
+RONI RECYCLE ADMIN - PWA V54 FIX
+
+Isi paket:
+- index.html: aplikasi utama
+- manifest.webmanifest: identitas dan ikon PWA
+- sw.js: service worker/cache versi perbaikan
+- icons/: ikon 192px, 512px, dan maskable
+
+Hosting GitHub Pages:
+1. Unggah seluruh isi ZIP ke root repository (bukan folder pembungkus).
+2. Pastikan nama halaman utama tepat index.html.
+3. GitHub Pages: Deploy from a branch, branch main, folder /(root).
+4. Buka https://blegendhug.github.io/Hitung_nota_v54/ lalu refresh.
+
+Catatan: data aplikasi disimpan di browser/perangkat. Ekspor backup secara berkala dan jangan hapus data situs/browser tanpa backup.
